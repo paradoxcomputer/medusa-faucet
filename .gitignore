@@ -1,0 +1,11 @@
+# The engine tree setup-engine.sh materialises: a pinned clone, not our source.
+.lez-build/
+
+# cargo build output (each crate is standalone, so each has its own target/)
+target/
+*/target/
+
+# nix / editor noise
+result
+result-*
+.direnv/
